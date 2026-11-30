@@ -41,7 +41,7 @@ Tkinter is included with many Python installations. On some Linux
 distributions, it may need to be installed separately.
 Installation
 1. Clone the repository:
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+   [https://github.com/mardydy58-dev/turtle-crossing.git](https://github.com/mardydy58-dev/Equations-for-Water-Infiltration-into-Soil/tree/main)
    cd YOUR_REPOSITORY
 2. (Optional) Create and activate a virtual environment:
    python -m venv .venv
